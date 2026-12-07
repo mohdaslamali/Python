@@ -1,0 +1,7 @@
+Ticket 1: VALID JSON -> {'category': 'Billing', 'confidence': 'high'}
+Ticket 2: VALID JSON -> {'category': 'Technical', 'confidence': 'high'}
+Ticket 3: VALID JSON -> {'category': 'Account', 'confidence': 'high'}
+Ticket 4: VALID JSON -> {'category': 'Billing', 'confidence': 'high'}
+Ticket 5: VALID JSON -> {'category': 'Technical', 'confidence': 'high'}
+
+Valid JSON Score: 5/5

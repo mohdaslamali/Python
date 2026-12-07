@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "text": "I was charged twice for my monthly subscription this morning. Please refund the extra amount.",
+    "expected": "Billing"
+  },
+  {
+    "id": 2,
+    "text": "The mobile app crashes immediately every time I try to upload a PDF invoice.",
+    "expected": "Technical"
+  },
+  {
+    "id": 3,
+    "text": "I forgot my password and the reset link is not arriving in my inbox.",
+    "expected": "Account"
+  },
+  {
+    "id": 4,
+    "text": "Can you update my company GST number on last month's receipt?",
+    "expected": "Billing"
+  },
+  {
+    "id": 5,
+    "text": "API requests are returning a 504 Gateway Timeout error since 10 AM.",
+    "expected": "Technical"
+  }
+]

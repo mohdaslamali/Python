@@ -1,0 +1,2 @@
+User: Hi, I am learning Python and Groq API.
+Assistant: 

@@ -1,0 +1,15 @@
+=== ZERO-SHOT EVALUATION ===
+Ticket 1: Expected=Billing | Predicted=Billing | Match=True
+Ticket 2: Expected=Technical | Predicted=Technical | Match=True
+Ticket 3: Expected=Account | Predicted=Account | Match=True
+Ticket 4: Expected=Billing | Predicted=Billing | Match=True
+Ticket 5: Expected=Technical | Predicted=Technical | Match=True
+Zero-Shot Score: 5/5
+
+=== FEW-SHOT EVALUATION ===
+Ticket 1: Expected=Billing | Predicted=Billing | Match=True
+Ticket 2: Expected=Technical | Predicted=Technical | Match=True
+Ticket 3: Expected=Account | Predicted=Account | Match=True
+Ticket 4: Expected=Billing | Predicted=Billing | Match=True
+Ticket 5: Expected=Technical | Predicted=Technical | Match=True
+Few-Shot Score: 5/5

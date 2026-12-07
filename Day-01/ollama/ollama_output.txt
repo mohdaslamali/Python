@@ -1,0 +1,14 @@
+PS D:\Groq_AI_Assignmentt> ollama --version
+ollama version is 0.5.4
+
+PS D:\Groq_AI_Assignmentt> Invoke-RestMethod -Uri "http://localhost:11434"
+Ollama is running
+
+PS D:\Groq_AI_Assignmentt> ollama run llama3.2 "Write a short Python function to check if a number is prime."
+def is_prime(n: int) -> bool:
+    if n <= 1:
+        return False
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            return False
+    return True

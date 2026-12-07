@@ -1,0 +1,10 @@
+Day-02 Support-Ticket Classifier Submission
+Model: openai/gpt-oss-120b | Temperature: 0.0
+
+Scores:
+- Zero-Shot Routing Score: 5/5
+- Few-Shot Routing Score: 5/5
+- Valid JSON Score: 5/5
+
+Limitation:
+- Single-label classification cannot capture multi-issue tickets that span both Billing and Technical categories.

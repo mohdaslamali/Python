@@ -1,0 +1,1 @@
+An API (Application Programming Interface) is a set of rules and tools that lets different software programs communicate and use each other's functionality. Think of it as a menu in a restaurant: it tells you what you can request (the "endpoints") and how to ask for it, without you needing to know how the kitchen (the underlying code) prepares the dish.

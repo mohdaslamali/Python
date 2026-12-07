@@ -1,0 +1,11 @@
+﻿**1. Follow PEPΓÇ»8 & use linters**  
+   - Consistent naming (snake_case), indentation (4 spaces), line length (ΓëñΓÇ»79 chars).  
+   - Run tools like `flake8`, `black`, or `ruff` automatically to catch style issues early.
+
+**2. Keep functions small & purposeful**  
+   - Aim for a single, wellΓÇænamed responsibility per function (ideally ΓëñΓÇ»20ΓÇ»lines).  
+   - Return early, avoid deep nesting, and use type hints to make intent explicit.
+
+**3. Prefer explicit over implicit**  
+   - Use clear variable names, avoid magic numbers (replace with constants or enums).  
+   - Leverage PythonΓÇÖs standard library (`pathlib`, `dataclasses`, `contextlib`) instead of clever hacksΓÇöreadability trumps cleverness.
